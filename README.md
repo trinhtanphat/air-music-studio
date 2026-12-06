@@ -13,3 +13,6 @@ Web nhạc cụ AR tiếng Việt, dùng webcam và MediaPipe Hands (hai tay). C
 ## Phát triển
 Node.js: chạy `node test.mjs`; kiểm tra cú pháp `node --check app.mjs`. Chạy server tĩnh bằng `python -m http.server 8000` và mở http://localhost:8000.
 Triển khai Pages: Settings > Pages > Deploy from a branch > main > / (root). Không cần workflow CI tùy chỉnh.
+
+## V1.1
+Chơi bằng cả 10 ngón, năm màu theo loại ngón. Mọi ngón gảy mọi dây mặc định; tùy chọn giới hạn theo màu. Chế độ Vẽ dây mới: kéo từ đầu đến cuối, tối đa 64 dây. Chọn / kéo chỉnh: chọn dây, kéo thân hoặc hai đầu, đổi nốt/màu, xóa. Bố cục lưu trong localStorage; tạo bộ mẫu sẽ thay bố cục (có xác nhận).
